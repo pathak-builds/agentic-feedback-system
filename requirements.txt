@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+beautifulsoup4
+urllib3
+nltk
+scikit-learn
+scipy
+matplotlib
+seaborn
+streamlit
+crewai

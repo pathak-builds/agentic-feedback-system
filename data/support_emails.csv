@@ -1,0 +1,6 @@
+email_id,subject,body,sender_email,timestamp,priority
+E001,App Crash Report,"The app crashes on Samsung S22 whenever I upload files.",user1@gmail.com,2026-05-01 10:00,High
+E002,Feature Request: Dark Mode,"Please add dark mode for night usage.",user2@gmail.com,2026-05-01 12:00,Medium
+E003,Login Issue,"Cannot login after password reset.",user3@gmail.com,2026-05-02 08:00,High
+E004,Suggestion for Improvement,"Would love Google Calendar integration.",user4@gmail.com,2026-05-02 09:30,Low
+E005,Great App,"Your app improved my productivity a lot.",user5@gmail.com,2026-05-03 11:00,Low
